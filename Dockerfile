@@ -1,8 +1,8 @@
 # Intermediate staging container
 FROM debian:13-slim AS staging
 
-ARG VERSION="2.1.25"
-ARG SHA256="78da2f5aa99e9e0af7586d6bf82c04aae91165d53036720dabb26e855688f3ae"
+ARG VERSION="2.1.28"
+ARG SHA256="5f207455970c4cfb9eee40c258c08122c7544a2b1f2bcf9d02bb94d901c33cbb"
 ARG URL="https://www.factorio.com/get-download/${VERSION}/headless/linux64"
 
 # Create staging directory
